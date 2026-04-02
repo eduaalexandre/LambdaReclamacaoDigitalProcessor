@@ -1,6 +1,7 @@
 using Amazon.DynamoDBv2;
 using Amazon.EventBridge;
 using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.Logging;
 using ReclamacaoDigitalProcessor.Application.Commands;
 using ReclamacaoDigitalProcessor.Application.Interfaces;
 using ReclamacaoDigitalProcessor.Infrastructure.DynamoDB;
@@ -34,6 +35,13 @@ public static class Startup
     public static IServiceProvider ConfigureServices(IServiceCollection? services = null)
     {
         services ??= new ServiceCollection();
+
+        // Logging
+        services.AddLogging(builder =>
+        {
+            builder.SetMinimumLevel(LogLevel.Information);
+            builder.AddConsole();
+        });
 
         // AWS SDK clients
         services.AddSingleton<IAmazonDynamoDB, AmazonDynamoDBClient>();
