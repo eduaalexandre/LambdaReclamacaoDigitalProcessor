@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "dgSpecHash": "5eLeNKIeI7v7HK5zyeJf8KoVpXsR7KlVNkJc0AmthrsPV99Ksng1XThHJWRwgLgwYBuxbf7aBFxA9wRiVEauHA==",
+  "success": true,
+  "projectFilePath": "C:\\Sistemas\\LambdaReclamacaoDigitalProcessor\\src\\ReclamacaoDigitalProcessor\\ReclamacaoDigitalProcessor.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\eduar\\.nuget\\packages\\amazon.lambda.core\\2.8.1\\amazon.lambda.core.2.8.1.nupkg.sha512",
+    "C:\\Users\\eduar\\.nuget\\packages\\amazon.lambda.serialization.systemtextjson\\2.4.5\\amazon.lambda.serialization.systemtextjson.2.4.5.nupkg.sha512",
+    "C:\\Users\\eduar\\.nuget\\packages\\amazon.lambda.sqsevents\\2.2.1\\amazon.lambda.sqsevents.2.2.1.nupkg.sha512",
+    "C:\\Users\\eduar\\.nuget\\packages\\awssdk.core\\3.7.500.95\\awssdk.core.3.7.500.95.nupkg.sha512",
+    "C:\\Users\\eduar\\.nuget\\packages\\awssdk.dynamodbv2\\3.7.513.1\\awssdk.dynamodbv2.3.7.513.1.nupkg.sha512",
+    "C:\\Users\\eduar\\.nuget\\packages\\awssdk.eventbridge\\3.7.502.59\\awssdk.eventbridge.3.7.502.59.nupkg.sha512",
+    "C:\\Users\\eduar\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\8.0.1\\microsoft.extensions.dependencyinjection.8.0.1.nupkg.sha512",
+    "C:\\Users\\eduar\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.2\\microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512",
+    "C:\\Users\\eduar\\.nuget\\packages\\microsoft.netcore.app.crossgen2.win-x64\\8.0.0\\microsoft.netcore.app.crossgen2.win-x64.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
