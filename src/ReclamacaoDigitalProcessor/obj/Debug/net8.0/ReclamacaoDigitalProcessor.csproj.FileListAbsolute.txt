@@ -22,3 +22,13 @@ C:\Sistemas\LambdaReclamacaoDigitalProcessor\src\ReclamacaoDigitalProcessor\obj\
 C:\Sistemas\LambdaReclamacaoDigitalProcessor\src\ReclamacaoDigitalProcessor\obj\Debug\net8.0\ReclamacaoDigitalProcessor.pdb
 C:\Sistemas\LambdaReclamacaoDigitalProcessor\src\ReclamacaoDigitalProcessor\obj\Debug\net8.0\ReclamacaoDigitalProcessor.genruntimeconfig.cache
 C:\Sistemas\LambdaReclamacaoDigitalProcessor\src\ReclamacaoDigitalProcessor\obj\Debug\net8.0\ref\ReclamacaoDigitalProcessor.dll
+C:\Sistemas\LambdaReclamacaoDigitalProcessor\src\ReclamacaoDigitalProcessor\bin\Debug\net8.0\Microsoft.Extensions.Configuration.dll
+C:\Sistemas\LambdaReclamacaoDigitalProcessor\src\ReclamacaoDigitalProcessor\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Sistemas\LambdaReclamacaoDigitalProcessor\src\ReclamacaoDigitalProcessor\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Binder.dll
+C:\Sistemas\LambdaReclamacaoDigitalProcessor\src\ReclamacaoDigitalProcessor\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Sistemas\LambdaReclamacaoDigitalProcessor\src\ReclamacaoDigitalProcessor\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Sistemas\LambdaReclamacaoDigitalProcessor\src\ReclamacaoDigitalProcessor\bin\Debug\net8.0\Microsoft.Extensions.Logging.Configuration.dll
+C:\Sistemas\LambdaReclamacaoDigitalProcessor\src\ReclamacaoDigitalProcessor\bin\Debug\net8.0\Microsoft.Extensions.Logging.Console.dll
+C:\Sistemas\LambdaReclamacaoDigitalProcessor\src\ReclamacaoDigitalProcessor\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Sistemas\LambdaReclamacaoDigitalProcessor\src\ReclamacaoDigitalProcessor\bin\Debug\net8.0\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+C:\Sistemas\LambdaReclamacaoDigitalProcessor\src\ReclamacaoDigitalProcessor\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll

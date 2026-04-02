@@ -17,6 +17,8 @@
     <PackageReference Include="AWSSDK.DynamoDBv2" Version="3.*" />
     <PackageReference Include="AWSSDK.EventBridge" Version="3.*" />
     <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="8.*" />
+    <PackageReference Include="Microsoft.Extensions.Logging" Version="8.*" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Console" Version="8.*" />
   </ItemGroup>
 
 </Project>
