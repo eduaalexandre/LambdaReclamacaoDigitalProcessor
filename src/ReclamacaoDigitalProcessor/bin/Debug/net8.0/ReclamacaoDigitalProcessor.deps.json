@@ -1,0 +1,163 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ReclamacaoDigitalProcessor/1.0.0": {
+        "dependencies": {
+          "AWSSDK.DynamoDBv2": "3.7.513.1",
+          "AWSSDK.EventBridge": "3.7.502.59",
+          "Amazon.Lambda.Core": "2.8.1",
+          "Amazon.Lambda.SQSEvents": "2.2.1",
+          "Amazon.Lambda.Serialization.SystemTextJson": "2.4.5",
+          "Microsoft.Extensions.DependencyInjection": "8.0.1"
+        },
+        "runtime": {
+          "ReclamacaoDigitalProcessor.dll": {}
+        }
+      },
+      "Amazon.Lambda.Core/2.8.1": {
+        "runtime": {
+          "lib/net8.0/Amazon.Lambda.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Amazon.Lambda.Serialization.SystemTextJson/2.4.5": {
+        "dependencies": {
+          "Amazon.Lambda.Core": "2.8.1"
+        },
+        "runtime": {
+          "lib/net8.0/Amazon.Lambda.Serialization.SystemTextJson.dll": {
+            "assemblyVersion": "0.0.0.0",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "Amazon.Lambda.SQSEvents/2.2.1": {
+        "runtime": {
+          "lib/net8.0/Amazon.Lambda.SQSEvents.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "AWSSDK.Core/3.7.500.95": {
+        "runtime": {
+          "lib/net8.0/AWSSDK.Core.dll": {
+            "assemblyVersion": "3.3.0.0",
+            "fileVersion": "3.7.500.95"
+          }
+        }
+      },
+      "AWSSDK.DynamoDBv2/3.7.513.1": {
+        "dependencies": {
+          "AWSSDK.Core": "3.7.500.95"
+        },
+        "runtime": {
+          "lib/net8.0/AWSSDK.DynamoDBv2.dll": {
+            "assemblyVersion": "3.3.0.0",
+            "fileVersion": "3.7.513.1"
+          }
+        }
+      },
+      "AWSSDK.EventBridge/3.7.502.59": {
+        "dependencies": {
+          "AWSSDK.Core": "3.7.500.95"
+        },
+        "runtime": {
+          "lib/net8.0/AWSSDK.EventBridge.dll": {
+            "assemblyVersion": "3.3.0.0",
+            "fileVersion": "3.7.502.59"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection/8.0.1": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.2"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.DependencyInjection.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1024.46610"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection.Abstractions/8.0.2": {
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1024.46610"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ReclamacaoDigitalProcessor/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Amazon.Lambda.Core/2.8.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-wLrBdUXY1jn12o3+sar5c5ApMJPGEMye+1rnyDjwCKA2rcPNMZbNsKLQ76bV+DGnx5CN8bArB26SKB/rEuxIxQ==",
+      "path": "amazon.lambda.core/2.8.1",
+      "hashPath": "amazon.lambda.core.2.8.1.nupkg.sha512"
+    },
+    "Amazon.Lambda.Serialization.SystemTextJson/2.4.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-5A/uFtcGBbRP7yA2dAaG6H67Sb0HKvzy8tscHj8b4QiYsZ3fFykBdfqcYuLgIlTHJIutz6JzF8gOvlYH9/5s7g==",
+      "path": "amazon.lambda.serialization.systemtextjson/2.4.5",
+      "hashPath": "amazon.lambda.serialization.systemtextjson.2.4.5.nupkg.sha512"
+    },
+    "Amazon.Lambda.SQSEvents/2.2.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-DnDW50+hggx+mQm7uphftCUJqSk9M68Dv+PVqRVd+f3soxYksFk+9QRZHmjBkh3+yG1JPGUPcPBqxOMGcfcA2w==",
+      "path": "amazon.lambda.sqsevents/2.2.1",
+      "hashPath": "amazon.lambda.sqsevents.2.2.1.nupkg.sha512"
+    },
+    "AWSSDK.Core/3.7.500.95": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-q0iRQctC0n98mmqc5qksC7zNSl8ozBzyTFaCdcUtACsw5RXx5dO2EeO+AP9daVTLLszHXL61CZ7JCj8CwRMdow==",
+      "path": "awssdk.core/3.7.500.95",
+      "hashPath": "awssdk.core.3.7.500.95.nupkg.sha512"
+    },
+    "AWSSDK.DynamoDBv2/3.7.513.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-rtkpz4r+M3z1SKAwDM0Htdu5JLLOB6jxKVfUqfsck1SY8gV8iQTcGnxXBn4tD6bjHJRrwwA16RGCjKGpDcGC1Q==",
+      "path": "awssdk.dynamodbv2/3.7.513.1",
+      "hashPath": "awssdk.dynamodbv2.3.7.513.1.nupkg.sha512"
+    },
+    "AWSSDK.EventBridge/3.7.502.59": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-e46McO7XJ4ItctvkpcO0i/b4AxCeTOjM1N5gbpSTSWRLcb1o0CEUI5116wQz7wJ5V3ASnegXqyIDktWYPjDkpA==",
+      "path": "awssdk.eventbridge/3.7.502.59",
+      "hashPath": "awssdk.eventbridge.3.7.502.59.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyInjection/8.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-BmANAnR5Xd4Oqw7yQ75xOAYODybZQRzdeNucg7kS5wWKd2PNnMdYtJ2Vciy0QLylRmv42DGl5+AFL9izA6F1Rw==",
+      "path": "microsoft.extensions.dependencyinjection/8.0.1",
+      "hashPath": "microsoft.extensions.dependencyinjection.8.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyInjection.Abstractions/8.0.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3iE7UF7MQkCv1cxzCahz+Y/guQbTqieyxyaWKhrRO91itI9cOKO76OHeQDahqG4MmW5umr3CcCvGmK92lWNlbg==",
+      "path": "microsoft.extensions.dependencyinjection.abstractions/8.0.2",
+      "hashPath": "microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512"
+    }
+  }
+}
